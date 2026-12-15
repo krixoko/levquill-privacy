@@ -1,10 +1,10 @@
-Levquill: Bubble Level
+Wasserwaage und Neigungsmesser
 
 Nutzungsbedingungen · Fassung vom 15. Dezember 2026
 
 com.alexoko.levquill
 
-Was du bei Levquill: Bubble Level beachten solltest, wie du deine Daten schützt und welche Rechte du bei Problemen hast.
+Was du bei Wasserwaage und Neigungsmesser beachten solltest, wie du deine Daten schützt und welche Rechte du bei Problemen hast.
 
 Neigung und Kalibrierung
 
@@ -12,7 +12,7 @@ Hülle, Kameravorsprung, Sensoren und Untergrund beeinflussen die Messung. Prüf
 
 Wann diese Bedingungen gelten
 
-Ich bin Alex Ovcinnikov und entwickle Levquill: Bubble Level. Diese Bedingungen betreffen die Nutzung der App im Verhältnis zwischen dir und mir. Sie gelten nur, wenn wir sie wirksam vereinbart haben. Der Aufruf dieser Seite oder die weitere Nutzung der App allein ändert keinen bestehenden Vertrag.
+Ich bin Alex Ovcinnikov und entwickle Wasserwaage und Neigungsmesser. Diese Bedingungen betreffen die Nutzung der App im Verhältnis zwischen dir und mir. Sie gelten nur, wenn wir sie wirksam vereinbart haben. Der Aufruf dieser Seite oder die weitere Nutzung der App allein ändert keinen bestehenden Vertrag.
 
 Maßgeblich ist die vereinbarte Fassung. Individuelle Absprachen haben Vorrang. Zwingende Rechte, die dir nach dem für dich geltenden Recht zustehen, bleiben erhalten.
 
